@@ -41,6 +41,7 @@
     <string name="button_save">Save</string>
     <string name="not_logged_in">Not logged in</string>
     <string name="error_no_email">Please type a valid email</string>
+    <string name="snackbar_error_self_contact">You cannot add yourself as a contact</string>
     <string name="snackbar_error_contact_not_found">No contact found with provided email</string>
     <string name="error_empty_name_field">Please provide a name</string>
     <string name="snackbar_error_empty_email_field">Please provide an email</string>
